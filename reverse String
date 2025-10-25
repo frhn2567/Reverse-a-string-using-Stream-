@@ -1,0 +1,24 @@
+import java.util.*;
+import java.util.stream.Collectors;
+class revesreString {
+    public static void main(String[] args) {
+
+        String s="hello";
+
+     /* String res= s.chars().boxed().sorted(Comparator.reverseOrder())
+             .map(ch->String.valueOf((char)ch.intValue()))
+             .collect(Collectors.joining());
+        System.out.println(res);
+        */
+
+        String res=s.chars()
+            .mapToObj(ch->String.valueOf((char)ch))
+             .sorted(Comparator.reverseOrder())
+               .collect(Collectors.joining());
+        System.out.println(res);       
+    
+          
+          
+          
+    }
+}
